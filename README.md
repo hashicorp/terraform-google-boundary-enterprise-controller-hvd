@@ -123,11 +123,11 @@ One of the following mechanisms for shell access to Boundary VM instances:
 
 Below are links to docs pages related to deployment customizations and day 2 operations of your Boundary Controller instance.
 
-- [Deployment Customizations](https://github.com/hashicorp/terraform-google-boundary-enterprise-controller-hvd/blob/main/docs/deployment-customizations.md)
-- [Upgrading Boundary version](https://github.com/hashicorp/terraform-google-boundary-enterprise-controller-hvd/blob/main/docs/boundary-version-upgrades.md)
-- [Rotating Boundary TLS/SSL certificates](https://github.com/hashicorp/terraform-google-boundary-enterprise-controller-hvd/blob/main/docs/boundary-cert-rotation.md)
-- [Updating/modifying Boundary configuration settings](https://github.com/hashicorp/terraform-google-boundary-enterprise-controller-hvd/blob/main/docs/boundary-config-settings.md)
-- [Authenticate to Boundary Cluster with Boundary CLI](https://github.com/hashicorp/terraform-google-boundary-enterprise-controller-hvd/blob/main/docs/boundary-cli-auth.md)
+- [Deployment Customizations](./docs/deployment-customizations.md)
+- [Upgrading Boundary version](./docs/boundary-version-upgrades.md)
+- [Rotating Boundary TLS/SSL certificates](./docs/boundary-cert-rotation.md)
+- [Updating/modifying Boundary configuration settings](./docs/boundary-config-settings.md)
+- [Authenticate to Boundary Cluster with Boundary CLI](./docs/boundary-cli-auth.md)
 
 
 ## Module support
